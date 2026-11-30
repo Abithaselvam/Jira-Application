@@ -6,7 +6,7 @@ import { requireAuth } from "@/lib/requireAuth";
 import { ok, notConfigured, errorResponse } from "@/lib/api";
 
 export const dynamic = "force-dynamic";
-export const maxDuration = 800;
+export const maxDuration = 300;
 
 export async function POST(request) {
   if (!(await requireAuth())) return errorResponse("Unauthorized", 401);
